@@ -14,9 +14,12 @@ cloudinary/PROFILE_QUAD-2_sq52de.png
 cloudinary/PROFILE_QUAD-2_yp9c9b.png
 cloudinary/PROFILE_QUAD-3_io33rs.png
 cloudinary/PROFILE_QUAD-3_lkxuts.png
+cloudinary/PROFILE_QUAD-4_dmgufl.png
 cloudinary/PROFILE_QUAD-4_yerkbn.png
+cloudinary/PROFILE_QUAD-5_nyb78v.png
 cloudinary/PROFILE_QUAD-5_qovn5o.png
 cloudinary/PROFILE_QUAD-6_micpub.png
 cloudinary/PROFILE_QUAD-7_jomeqs.png
 cloudinary/PROFILE_QUAD-8_lmskbe.png
+cloudinary/PROFILE_QUAD_q0suyf.png
 cloudinary/PROFILE_QUAD_ytxu1i.png
